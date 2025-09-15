@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        // 11 - Escreva um programa para imprimir todas as tabuadas de 1 a N. N será informado pelo usuário.
+
+        let num = parseInt(prompt("Digite até o número da tabuada desejada: "));
+
+        for (let i = 1; i <= num; i++) {
+            let mensagem = "";
+            for (let j = 1; j <= 10; j++) {
+                console.log(i + "x" + j + "=" + (i * j));
+                mensagem += i + "x" + j + "=" + (i * j) + "\n";
+            }
+            alert(mensagem);
+        }
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

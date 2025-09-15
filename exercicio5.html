@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+
+let num1 = parseInt(prompt("Digite o primeiro número (menor):"));
+let num2 = parseInt(prompt("Digite o segundo número (maior):"));
+
+
+let soma = 0;
+let contador = 0;
+
+
+for (let i = num1; i <= num2; i++) {
+
+  soma += i;
+
+  contador++;
+}
+
+
+let media = 0;
+
+
+if (contador > 0) {
+  media = soma / contador;
+}
+
+
+alert("A média aritmética dos números entre " + num1 + " e " + num2 + " é: " + media.toFixed(2));
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
